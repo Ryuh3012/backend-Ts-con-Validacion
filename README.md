@@ -1,0 +1,1 @@
+Ahora ts o typescript en el backend, con el su tipado... Ahora con mejor practica 
